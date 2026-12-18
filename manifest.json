@@ -299,5 +299,12 @@
     "cover": true,
     "icon": true,
     "motif": "emoji:brain"
+  },
+  {
+    "slug": "office-backstab",
+    "page_id": "43aabdd7-e4df-81a5-8681-ed531a3e0e48",
+    "cover": true,
+    "icon": true,
+    "motif": "emoji:speak-no-evil-monkey"
   }
 ]
